@@ -82,8 +82,8 @@ Traditional aids like white canes or guide dogs are helpful but come with limita
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/VisionStick.git
-cd VisionStick
+git clone https://github.com/Dhanush0213/Vision_Stick.git
+cd Vision_Stick
 
 # Create virtual environment
 python -m venv venv
@@ -153,8 +153,8 @@ Optional Modules:
 
 ## 👥 Contributors
 
-- **Your Name** – DHANUSH.D, ML Developer  
-- **Teammates’ Names** – Hardware Integration, Voice Interface, Documentation  
+- **D.DHANUSH** – Project Lead, ML Developer  
+- **U.PavanKumar**,**A.J.JafferSiddque** – Hardware Integration, Voice Interface, Documentation  
 
 ---
 
